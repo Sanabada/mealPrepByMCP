@@ -1,0 +1,8 @@
+# requirements.txt
+# Requires: Python >= 3.11
+
+mcp[cli]==1.26.0
+httpx==0.28.1
+
+# Optional but recommended (nice CLI workflow, used for `uv run mcp install ...`)
+uv==0.10.7
